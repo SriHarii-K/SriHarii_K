@@ -14,7 +14,7 @@ I build AI security tools and the backends behind them, mostly in Python. Third-
  
 ## Hackathons
  
-- **CodeCrafters India 2026**: built BriefReady as part of team Nexora.
+- **CodeCrafters India 2026**: ranked 7th with team Nexora for BriefReady.
  
 ## Stack
  
